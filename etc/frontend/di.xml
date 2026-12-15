@@ -8,4 +8,19 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
     <preference for="Magento\PageBuilder\Model\Filter\Template" type="SR\PageBuilder\Model\Filter\Template"/>
+    <type name="Magento\Framework\Controller\ResultInterface">
+        <plugin name="sr_pagebuilder_inject_faq_schema"
+                type="SR\PageBuilder\Plugin\Result\InjectFaqSchemaPlugin"
+                sortOrder="-10"/>
+    </type>
+    <type name="SR\PageBuilder\Plugin\Result\InjectFaqSchemaPlugin">
+        <arguments>
+            <argument name="allowedActions" xsi:type="array">
+                <item name="cms_index_index" xsi:type="string">cms_index_index</item>
+                <item name="cms_page_view" xsi:type="string">cms_page_view</item>
+                <item name="catalog_product_view" xsi:type="string">catalog_product_view</item>
+                <item name="catalog_category_view" xsi:type="string">catalog_category_view</item>
+            </argument>
+        </arguments>
+    </type>
 </config>

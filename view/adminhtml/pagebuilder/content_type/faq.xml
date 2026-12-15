@@ -7,7 +7,7 @@
 -->
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_PageBuilder:etc/content_type.xsd">
     <type name="faq"
-          label="Accordion"
+          label="FAQ (Accordion)"
           component="Magento_PageBuilder/js/content-type-collection"
           preview_component="SR_PageBuilder/js/content-type/faq/preview"
           master_component="Magento_PageBuilder/js/content-type/master-collection"
